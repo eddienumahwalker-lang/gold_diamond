@@ -22,7 +22,7 @@ export default function App() {
     setStatus('Sending...');
 
     try {
-      const response = await fetch('http://localhost:3000/api/inquiries', {
+      const response = await fetch('https://gold-diamond.onrender.com/api/inquiries', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
