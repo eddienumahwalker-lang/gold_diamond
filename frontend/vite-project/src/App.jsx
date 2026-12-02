@@ -22,7 +22,7 @@ export default function App() {
     setStatus('Sending...');
 
     try {
-      const response = await fetch('https://surprise-kitchen.vercel.app/', {
+      const response = await fetch('https://gold-diamond-five.vercel.app/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
